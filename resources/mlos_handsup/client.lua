@@ -1,0 +1,3 @@
+local up=false
+RegisterCommand('handsup',function() local p=PlayerPedId(); if IsPedInAnyVehicle(p,false) or IsEntityDead(p) then return end; if not up then RequestAnimDict('missminuteman_1ig_2'); while not HasAnimDictLoaded('missminuteman_1ig_2') do Wait(20) end; TaskPlayAnim(p,'missminuteman_1ig_2','handsup_base',8.0,-8.0,-1,49,0,false,false,false); up=true else ClearPedSecondaryTask(p); up=false end end,false)
+RegisterKeyMapping('handsup','Haende heben/senken','keyboard','X')
