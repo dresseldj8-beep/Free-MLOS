@@ -1,0 +1,6 @@
+fx_version 'cerulean'
+game 'gta5'
+author 'FreeMLOS'
+description 'Hände hoch mit /handsup oder Taste X.'
+version '1.0.0'
+client_script 'client.lua'
