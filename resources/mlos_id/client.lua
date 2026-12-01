@@ -1,0 +1,1 @@
+RegisterCommand('myid',function() TriggerEvent('chat:addMessage',{args={'Deine ID',('%s (ID: %s)'):format(GetPlayerName(PlayerId()) or 'Unbekannt',GetPlayerServerId(PlayerId()))}}) end,false)
