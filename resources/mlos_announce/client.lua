@@ -1,0 +1,1 @@
+RegisterNetEvent('mlos_announce:show',function(m) TriggerEvent('chat:addMessage',{color={255,190,60},args={'SERVER-ANKUENDIGUNG',tostring(m)}}) end)
