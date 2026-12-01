@@ -1,0 +1,1 @@
+RegisterCommand('engine',function() local p=PlayerPedId(); if not IsPedInAnyVehicle(p,false) then return end; local v=GetVehiclePedIsIn(p,false); if GetPedInVehicleSeat(v,-1)~=p then return end; local on=GetIsVehicleEngineRunning(v); SetVehicleEngineOn(v,not on,false,true); TriggerEvent('chat:addMessage',{args={'FreeMLOS',on and 'Motor aus.' or 'Motor an.'}}) end,false)
