@@ -1,0 +1,6 @@
+fx_version 'cerulean'
+game 'gta5'
+author 'FreeMLOS'
+description 'Standalone welcome message'
+version '1.0.0'
+server_script 'server.lua'
